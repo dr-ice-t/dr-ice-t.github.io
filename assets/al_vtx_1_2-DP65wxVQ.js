@@ -1,0 +1,1 @@
+const t="al_vtx_1_2",n="AL VTX 1.2",o="Алюминиевый VTX 1.2",s="ПВХ-1 судоплатов",a=[[1040,"3"],[1080,"4"],[1120,"5"],[1160,"6"],[1200,"7"],[1240,"8"],[1280,"9"],[1320,"A"],[1360,"B"],[1400,"C"]],c={name:t,fullName:n,title:o,description:s,table:a};export{c as default,s as description,n as fullName,t as name,a as table,o as title};
